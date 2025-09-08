@@ -1,0 +1,77 @@
+{
+  "navigation": {
+    "home": "Accueil",
+    "exams": "Examens",
+    "profile": "Profil",
+    "subscription": "Abonnement",
+    "admin": "Administration"
+  },
+  "auth": {
+    "signIn": "Se connecter",
+    "signUp": "S'inscrire",
+    "signOut": "Se déconnecter",
+    "email": "Email",
+    "password": "Mot de passe",
+    "confirmPassword": "Confirmer le mot de passe",
+    "forgotPassword": "Mot de passe oublié ?",
+    "noAccount": "Vous n'avez pas de compte ?",
+    "hasAccount": "Vous avez déjà un compte ?",
+    "profile": {
+      "student": "Étudiant",
+      "parent": "Parent",
+      "teacher": "Enseignant",
+      "other": "Autre"
+    }
+  },
+  "exams": {
+    "title": "Archive des Examens",
+    "filter": {
+      "year": "Année",
+      "section": "Section",
+      "establishment": "Établissement",
+      "class": "Classe",
+      "period": "Période",
+      "type": "Type",
+      "subject": "Matière"
+    },
+    "metadata": {
+      "duration": "Durée",
+      "coefficient": "Coefficient",
+      "questions": "Questions"
+    },
+    "preview": "Aperçu",
+    "correction": "Correction",
+    "download": "Télécharger"
+  },
+  "subscription": {
+    "title": "Plans d'Abonnement",
+    "current": "Plan Actuel",
+    "upgrade": "Mettre à niveau",
+    "features": "Fonctionnalités",
+    "monthly": "Mensuel",
+    "annual": "Annuel",
+    "free": "Gratuit",
+    "premium": "Premium",
+    "payment": {
+      "mtnMomo": "MTN Mobile Money",
+      "orangeMoney": "Orange Money",
+      "processing": "Traitement du paiement...",
+      "success": "Paiement réussi !",
+      "failed": "Échec du paiement. Veuillez réessayer."
+    }
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "retry": "Réessayer",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "search": "Rechercher...",
+    "filter": "Filtrer",
+    "clear": "Effacer",
+    "next": "Suivant",
+    "previous": "Précédent"
+  }
+}

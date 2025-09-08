@@ -1,0 +1,77 @@
+{
+  "navigation": {
+    "home": "Home",
+    "exams": "Exams",
+    "profile": "Profile",
+    "subscription": "Subscription",
+    "admin": "Admin"
+  },
+  "auth": {
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "signOut": "Sign Out",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "forgotPassword": "Forgot Password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "profile": {
+      "student": "Student",
+      "parent": "Parent",
+      "teacher": "Teacher",
+      "other": "Other"
+    }
+  },
+  "exams": {
+    "title": "Exam Archive",
+    "filter": {
+      "year": "Year",
+      "section": "Section",
+      "establishment": "Establishment",
+      "class": "Class",
+      "period": "Period",
+      "type": "Type",
+      "subject": "Subject"
+    },
+    "metadata": {
+      "duration": "Duration",
+      "coefficient": "Coefficient",
+      "questions": "Questions"
+    },
+    "preview": "Preview",
+    "correction": "Correction",
+    "download": "Download"
+  },
+  "subscription": {
+    "title": "Subscription Plans",
+    "current": "Current Plan",
+    "upgrade": "Upgrade",
+    "features": "Features",
+    "monthly": "Monthly",
+    "annual": "Annual",
+    "free": "Free",
+    "premium": "Premium",
+    "payment": {
+      "mtnMomo": "MTN Mobile Money",
+      "orangeMoney": "Orange Money",
+      "processing": "Processing payment...",
+      "success": "Payment successful!",
+      "failed": "Payment failed. Please try again."
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "retry": "Retry",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "search": "Search...",
+    "filter": "Filter",
+    "clear": "Clear",
+    "next": "Next",
+    "previous": "Previous"
+  }
+}
